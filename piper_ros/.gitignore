@@ -1,0 +1,24 @@
+.catkin_workspace
+src/CMakeLists.txt
+devel
+build
+.vscode
+.idea
+src/piper/backup
+.catkin_workspace
+*.log
+*.7z
+*.zip
+*.tar
+analytical_solution
+oculus_reader
+__pycache__
+CATKIN_IGNORE
+log
+
+# 数据集文件 (rosbag)
+data_collect/hanger/
+data_collect/recover_from_E/
+data_collect/sweep_to_E/
+*.bag
+*.bag.active

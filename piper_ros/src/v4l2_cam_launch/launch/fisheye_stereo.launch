@@ -1,0 +1,28 @@
+<launch>
+  <node name="fisheye_left"  pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device"   value="/dev/fisheye_left" />
+    <param name="image_width"    value="640" />
+    <param name="image_height"   value="480" />
+    <param name="pixel_format"   value="mjpeg" />
+    <param name="camera_frame_id" value="fisheye_left_frame" />
+    <param name="frame_rate"     value="30" />
+  </node>
+
+  <node name="fisheye_right" pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device"   value="/dev/fisheye_right" />
+    <param name="image_width"    value="640" />
+    <param name="image_height"   value="480" />
+    <param name="pixel_format"   value="mjpeg" />
+    <param name="camera_frame_id" value="fisheye_right_frame" />
+    <param name="frame_rate"     value="30" />
+  </node>
+
+  <node name="wide_top"      pkg="usb_cam" type="usb_cam_node" output="screen">
+    <param name="video_device"   value="/dev/wide_top" />
+    <param name="image_width"    value="640" />
+    <param name="image_height"   value="480" />
+    <param name="pixel_format"   value="mjpeg" />
+    <param name="camera_frame_id" value="wide_top_frame" />
+    <param name="frame_rate"     value="30" />
+  </node>
+</launch>
